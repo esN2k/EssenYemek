@@ -1,6 +1,8 @@
 # EssenYemek
 
-A Flutter app for ordering weekly meal kits, with Firebase behind it. It is a prototype and was not released.
+A Flutter app for ordering weekly meal kits, with Firebase behind it.
+
+Status: prototype, not released. It started in FlutterFlow and continued as code.
 
 ## What works
 
@@ -55,8 +57,6 @@ flutter test integration_test/     # needs a device or emulator
 - `lib/bilesenlercomp/`: shared widgets
 - `firebase/`: Firestore rules and indexes
 - `docs/`: architecture and data model
-
-The project started in FlutterFlow and continued as code.
 
 ## License
 
